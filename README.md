@@ -1,38 +1,23 @@
-# Hi there, I'm Lucian or for friends just luciann 👋 
+<h1 align="center">Lucian Plamadeala</h1>
+<p align="center">
+  <strong>Full-Stack Developer</strong> &nbsp; / &nbsp; C# · JavaScript · React
+</p>
+<p align="center">
+  Based in Italy 🇮🇹 &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/justluciann/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/justluciann/">Instagram</a>
+</p>I’m Lucian, or luciann to friends. I write backend services in C# and build web interfaces with React. I started in graphic design, studied IT in Miami, and spent several years working across web development and marketing in the US before returning to Italy.
 
-## I'm a Fresh new Graduate in IT and I'm curently a very very junior Developer! !!
+My frontend background shapes how I approach backend work. When I design an API, I think about what the interface needs to show, what the server needs to validate, and how the client can recover when a request fails.
+Technical toolkit
+Area	Skills & tools
+C# backend	Object-oriented programming · Business logic · Input validation · Error handling
+Web services	REST APIs · JSON · Node.js · Express
+Data	SQL · MySQL · MongoDB · Mongoose
+Frontend	JavaScript · React · Redux · Gatsby · HTML · CSS · Tailwind CSS
+Development tools	Git · GitHub · Docker · Python · Netlify
+Design	Figma · Responsive layouts · Visual identity · GSAP · Lottie
+Beyond code
+I speak Italian and Romanian natively, English at C2, Spanish at B2, and Russian at A2.
 
-- 🌱 I’m currently learning everything 🧽
--	🗺️ Trying to conquest the front end field and then expand to the full stack development 🧭
-- 🕹️ Fun fact: I used to play profesionally Dota2 and Magic The Gathering 🔮
-
-### Connect with me:
-
-
-[<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="codeSTACKr | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-
-<br />
-
-### Languages and Tools:
-
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Gatsby" width="26px" src="https://raw.githubusercontent.com/github/explore/e94815998e4e0713912fed477a1f346ec04c3da2/topics/gatsby/gatsby.png" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<img align="left" alt="Php" width="26px" src="https://icons.iconarchive.com/icons/papirus-team/papirus-apps/512/github-bartzaalberg-php-tester-icon.png" />
-
-<br />
-<br />
-
-
-[instagram]: https://www.instagram.com/justluciann/
-[linkedin]: https://www.linkedin.com/in/justluciann/
-
+I used to play Dota 2 and Magic: The Gathering professionally. I still love a good draft in either game.
