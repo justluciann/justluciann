@@ -1,23 +1,16 @@
-<h1 align="center">Lucian Plamadeala</h1>
-<p align="center">
-  <strong>Full-Stack Developer</strong> &nbsp; / &nbsp; C# · JavaScript · React
-</p>
-<p align="center">
-  Based in Italy 🇮🇹 &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/justluciann/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/justluciann/">Instagram</a>
-</p>I’m Lucian, or luciann to friends. I write backend services in C# and build web interfaces with React. I started in graphic design, studied IT in Miami, and spent several years working across web development and marketing in the US before returning to Italy.
+<h1>Lucian Plamadeala</h1>
+<p><strong>Full-stack developer</strong> &nbsp;·&nbsp; Italy &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/justluciann/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/justluciann/">Instagram</a></p>
+<p>I build backend services in <strong>C#</strong> and web interfaces in <strong>React</strong>. I started in graphic design, studied IT in Miami, and worked in web development and marketing before returning to Italy.</p>
 
-My frontend background shapes how I approach backend work. When I design an API, I think about what the interface needs to show, what the server needs to validate, and how the client can recover when a request fails.
-Technical toolkit
-Area	Skills & tools
-C# backend	Object-oriented programming · Business logic · Input validation · Error handling
-Web services	REST APIs · JSON · Node.js · Express
-Data	SQL · MySQL · MongoDB · Mongoose
-Frontend	JavaScript · React · Redux · Gatsby · HTML · CSS · Tailwind CSS
-Development tools	Git · GitHub · Docker · Python · Netlify
-Design	Figma · Responsive layouts · Visual identity · GSAP · Lottie
-Beyond code
-I speak Italian and Romanian natively, English at C2, Spanish at B2, and Russian at A2.
+<h3>Tech stack</h3>
+<table>
+<tr><th align="left">Backend</th><td><code>C#</code> <code>Node.js</code> <code>Express</code> <code>REST APIs</code></td></tr>
+<tr><th align="left">Frontend</th><td><code>JavaScript</code> <code>React</code> <code>Redux</code> <code>Tailwind CSS</code> <code>Gatsby</code></td></tr>
+<tr><th align="left">Data</th><td><code>SQL</code> <code>MySQL</code> <code>MongoDB</code> <code>Mongoose</code></td></tr>
+<tr><th align="left">Tools</th><td><code>Git</code> <code>Docker</code> <code>Python</code> <code>Netlify</code></td></tr>
+<tr><th align="left">Design</th><td><code>Figma</code> <code>GSAP</code> <code>Lottie</code></td></tr>
+</table>
 
-I used to play Dota 2 and Magic: The Gathering professionally. I still love a good draft in either game.
+<h3>Beyond code</h3>
+<p>Italian and Romanian are my native languages. I also speak English (C2), Spanish (B2) and Russian (A2).</p>
+<p>🎮 I used to play <strong>Dota 2</strong> and <strong>Magic: The Gathering</strong> professionally. I still love a good draft in either game.</p>
